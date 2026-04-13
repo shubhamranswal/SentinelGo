@@ -1,0 +1,20 @@
+{
+  "roles": {
+    "admin": {
+      "actions": ["read", "write", "delete", "audit"]
+    },
+    "auditor": {
+      "actions": ["audit"]
+    },
+    "user": {
+      "actions": ["read"],
+      "rate_limit": {
+        "requests": 5,
+        "per_seconds": 60
+      }
+    },
+    "guest": {
+      "actions": []
+    }
+  }
+}
